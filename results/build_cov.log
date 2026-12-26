@@ -1,0 +1,3 @@
+2026-11-12 08:45:09,556 [INFO] build_cov: Constructed 11x11 covariance matrix for n=263.
+2026-11-12 08:45:09,556 [INFO] build_cov: Symmetry max |Cov - Cov.T| = 0.000e+00 (pass=True)
+2026-11-12 08:45:09,556 [INFO] build_cov: Corr PD=True (min eig=0.342740), Cov PD=True (min eig=0.218892), Cholesky=True

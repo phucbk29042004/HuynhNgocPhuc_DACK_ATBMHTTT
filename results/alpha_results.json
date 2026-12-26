@@ -1,0 +1,50 @@
+{
+  "paper_text_page8_quote": "we assessed the reliability of the knowledge construct using a standard Alpha Cronbach with results of 0.78, 0.74, and 0.69",
+  "reported_values_in_order": [
+    0.78,
+    0.74,
+    0.69
+  ],
+  "interpretation": "Paper text (p. 8) reports three alphas (0.78, 0.74, 0.69) but mistakenly refers to them as 'the knowledge construct'. Computing standardized (and raw) Cronbach's alpha from Table 3 shows close correspondence in descending order to Awareness (~0.793 std / ~0.787 raw vs 0.78), Risk (~0.740 std / ~0.739 raw vs 0.74), and Knowledge (~0.681 std / ~0.679 raw vs 0.69).",
+  "constructs": [
+    {
+      "construct": "Awareness",
+      "items": "A1,A2,A3,A4",
+      "k_items": 4,
+      "mean_interitem_corr": 0.4886166666666667,
+      "min_interitem_corr": 0.3335,
+      "max_interitem_corr": 0.6329,
+      "alpha_standardized": 0.7926137707754595,
+      "alpha_raw_cov": 0.7907496838944399,
+      "paper_reported_suspected": 0.78,
+      "abs_diff_std_vs_paper": 0.012613770775459443,
+      "abs_diff_raw_vs_paper": 0.010749683894439865
+    },
+    {
+      "construct": "Knowledge",
+      "items": "K1,K2",
+      "k_items": 2,
+      "mean_interitem_corr": 0.5162,
+      "min_interitem_corr": 0.5162,
+      "max_interitem_corr": 0.5162,
+      "alpha_standardized": 0.680912808336631,
+      "alpha_raw_cov": 0.6786367668112194,
+      "paper_reported_suspected": 0.69,
+      "abs_diff_std_vs_paper": 0.00908719166336891,
+      "abs_diff_raw_vs_paper": 0.01136323318878052
+    },
+    {
+      "construct": "Risk",
+      "items": "R1,R2,R3",
+      "k_items": 3,
+      "mean_interitem_corr": 0.4874,
+      "min_interitem_corr": 0.4778,
+      "max_interitem_corr": 0.4987,
+      "alpha_standardized": 0.7404294105732225,
+      "alpha_raw_cov": 0.7394731178850138,
+      "paper_reported_suspected": 0.74,
+      "abs_diff_std_vs_paper": 0.00042941057322254395,
+      "abs_diff_raw_vs_paper": 0.0005268821149861935
+    }
+  ]
+}

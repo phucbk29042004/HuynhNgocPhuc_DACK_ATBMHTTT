@@ -1,0 +1,2 @@
+2026-12-08 11:22:54,050 [INFO] hihc_ml: Target PCR (n=178) | Baseline OOF R2=0.3314 (RMSE=0.4548) | Best RandomForest OOF R2=0.4458 (RMSE=0.4141)
+2026-12-08 11:22:54,051 [INFO] hihc_ml: Target MBE (n=178) | Baseline OOF R2=0.2464 (RMSE=0.4854) | Best ExtraTrees OOF R2=0.3385 (RMSE=0.4548)

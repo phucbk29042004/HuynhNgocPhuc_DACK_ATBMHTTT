@@ -1,0 +1,174 @@
+{
+  "checks": [
+    {
+      "check_id": "5a_chi2_pvalue",
+      "description": "Exact p-value of Chi2=42.910 with df=36",
+      "paper_value": 0.199,
+      "computed_value": 0.199086,
+      "abs_diff": 8.59381787096658e-05,
+      "consistent": true,
+      "note": "Exact p=0.199086 rounds to 0.199 (matches Table 5). Implied RMSEA=0.02707 (paper 0.027), implied PCLOSE=0.91232 (paper 0.912)."
+    },
+    {
+      "check_id": "5b_indirect_H2xH3_vs_H4",
+      "description": "Product H2*H3 (0.181 * 0.336) vs reported H4 (0.067)",
+      "paper_value": 0.067,
+      "computed_value": 0.060816,
+      "abs_diff": 0.006184000000000002,
+      "consistent": false,
+      "note": "0.181 * 0.336 = 0.060816 (~0.061), differing by 0.006184 (~10%) from Table 6 H4=0.067."
+    },
+    {
+      "check_id": "5c_gender_mean_vs_table4",
+      "description": "Table 3 Gender mean (1.332) vs Table 4 (31.2% Male, 68.8% Female)",
+      "paper_value": 1.332,
+      "computed_value": 1.6882,
+      "abs_diff": 0.3562129277566539,
+      "consistent": false,
+      "note": "If Male=1, Female=2: expected mean=1.6882 (contradicts 1.332). If Female=1, Male=2: expected mean=1.3118 (close to 1.332, diff=0.0202)."
+    },
+    {
+      "check_id": "5c_gender_sd_bound",
+      "description": "Implied Gender SD = SE*sqrt(263) vs theoretical max binary SD",
+      "paper_value": 0.502736,
+      "computed_value": 0.500953,
+      "abs_diff": 0.001782227235025191,
+      "consistent": false,
+      "note": "SD_implied=0.5027 exceeds the mathematical maximum sample SD for any binary variable at n=263 (0.5010; or 0.4641 for 82/181 split, SE=0.0286). Possible causes: a 3rd code (e.g., Prefer not to say=3), missing Gender reducing effective n (~232), or SE rounding."
+    },
+    {
+      "check_id": "5c_age_table3_vs_table4",
+      "description": "Table 3 Age Mean (36.46) and SD (11.66) vs Table 4 grouped age distribution",
+      "paper_value": 36.46,
+      "computed_value": 36.56,
+      "abs_diff": 0.10463878326996223,
+      "consistent": true,
+      "note": "Table 4 grouped midpoint mean ~36.56, SD ~11.45 (assuming 60+ midpoint=65), broadly consistent with Table 3 mean=36.46, SD=11.66."
+    },
+    {
+      "check_id": "5d_tli_table5_vs_text",
+      "description": "TLI reported in Table 5 vs page 8 prose",
+      "paper_value": 0.983,
+      "computed_value": 0.989,
+      "abs_diff": 0.006000000000000005,
+      "consistent": false,
+      "note": "Table 5 prints TLI=0.983 and CFI=0.989, whereas p. 8 prose prints 'Tucker-Lewis index (TLI) = 0.989' (likely copied from CFI)."
+    },
+    {
+      "check_id": "5e_table_reference_swap",
+      "description": "Page 8 prose cites 'Table 5' for H1-H4 test results",
+      "paper_value": 5,
+      "computed_value": 6,
+      "abs_diff": 1,
+      "consistent": false,
+      "note": "Page 8 says 'As presented in Table 5, H1 is rejected...', whereas H1-H4 results are actually in Table 6 (p. 10)."
+    },
+    {
+      "check_id": "5f_table7_model1_n",
+      "description": "Table 7 Model 1 N=185 vs Table 4 Married + Relationship",
+      "paper_value": 185,
+      "computed_value": 185,
+      "abs_diff": 0,
+      "consistent": true,
+      "note": "Married (140) + Relationship (45) = 185, which matches Model 1 N=185. (Note: 218 on Table 4's Married row is cumulative Single 78 + Married 140, not Married+Relationship.)"
+    },
+    {
+      "check_id": "5f_table7_model2_n_and_label",
+      "description": "Table 7 Model 2 N=130 vs text '<30 years' (Table 4 N=74) and '<=35 years'",
+      "paper_value": 130,
+      "computed_value": 74,
+      "abs_diff": 56,
+      "consistent": false,
+      "note": "Page 9 prose contradicts itself in one clause: '<30 years of age (model 2, beta <= 35 years old'. Table 4 18-29 years is N=74 (not 130); <=35 lies inside 18-39 (74+103=177)."
+    },
+    {
+      "check_id": "5g_table7_model1_p_chi2",
+      "description": "Table 7 Model 1 & 2 Chi2 exact p-values (assuming df=36)",
+      "paper_value": 0.088,
+      "computed_value": 0.0885,
+      "abs_diff": 0.0005244657974592115,
+      "consistent": true,
+      "note": "Model 1: p(47.91, df=36)=0.0885 (paper 0.088), implied RMSEA=0.0424 (paper 0.042). Model 2: p(43.11, df=36)=0.1933 (paper 0.1932), implied RMSEA=0.0391 (paper 0.039)."
+    }
+  ],
+  "likert_implied_sd_and_ceiling": [
+    {
+      "variable": "A1",
+      "mean": 4.03,
+      "se": 0.068,
+      "sd_calc": 1.1027746823354263,
+      "mean_minus_1sd": 2.9272253176645737,
+      "mean_plus_1sd": 5.132774682335427
+    },
+    {
+      "variable": "A2",
+      "mean": 4.034,
+      "se": 0.061,
+      "sd_calc": 0.9892537591538382,
+      "mean_minus_1sd": 3.0447462408461616,
+      "mean_plus_1sd": 5.023253759153838
+    },
+    {
+      "variable": "A3",
+      "mean": 4.34,
+      "se": 0.067,
+      "sd_calc": 1.0865574075951994,
+      "mean_minus_1sd": 3.2534425924048005,
+      "mean_plus_1sd": 5.426557407595199
+    },
+    {
+      "variable": "A4",
+      "mean": 4.051,
+      "se": 0.067,
+      "sd_calc": 1.0865574075951994,
+      "mean_minus_1sd": 2.964442592404801,
+      "mean_plus_1sd": 5.1375574075951995
+    },
+    {
+      "variable": "K1",
+      "mean": 3.511,
+      "se": 0.066,
+      "sd_calc": 1.0703401328549724,
+      "mean_minus_1sd": 2.440659867145028,
+      "mean_plus_1sd": 4.581340132854972
+    },
+    {
+      "variable": "K2",
+      "mean": 3.672,
+      "se": 0.073,
+      "sd_calc": 1.1838610560365603,
+      "mean_minus_1sd": 2.48813894396344,
+      "mean_plus_1sd": 4.85586105603656
+    },
+    {
+      "variable": "R1",
+      "mean": 4.528,
+      "se": 0.044,
+      "sd_calc": 0.7135600885699817,
+      "mean_minus_1sd": 3.814439911430018,
+      "mean_plus_1sd": 5.241560088569981
+    },
+    {
+      "variable": "R2",
+      "mean": 4.434,
+      "se": 0.048,
+      "sd_calc": 0.7784291875308891,
+      "mean_minus_1sd": 3.655570812469111,
+      "mean_plus_1sd": 5.212429187530889
+    },
+    {
+      "variable": "R3",
+      "mean": 4.468,
+      "se": 0.048,
+      "sd_calc": 0.7784291875308891,
+      "mean_minus_1sd": 3.689570812469111,
+      "mean_plus_1sd": 5.2464291875308895
+    }
+  ],
+  "table4_totals_check": {
+    "Age": 263,
+    "Gender": 263,
+    "Relationship Status": 263,
+    "Work Status": 263
+  }
+}

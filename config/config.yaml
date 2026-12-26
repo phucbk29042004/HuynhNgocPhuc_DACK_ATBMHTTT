@@ -1,0 +1,175 @@
+project:
+  title: "Approximate Summary-Statistics Replication of McGregor et al. (2025)"
+  doi: "10.1093/cybsec/tyaf029"
+  license: "CC BY-NC-ND 4.0"
+  n_obs: 263
+
+paths:
+  pdf: "tyaf029.pdf"
+  table3_summary: "data/table3_summary.csv"
+  table3_corr: "data/table3_corr.csv"
+  table4_demographics: "data/table4_demographics.csv"
+  results_dir: "results"
+  hihc_sav: "data/paper 3 data HIHC.sav"
+  hihc_results_dir: "results/hihc"
+  figures_dir: "results/figures"
+
+variables:
+  order:
+    - A1
+    - A2
+    - A3
+    - A4
+    - K1
+    - K2
+    - R1
+    - R2
+    - R3
+    - Age
+    - Gender
+  constructs:
+    Awareness: [A1, A2, A3, A4]
+    Knowledge: [K1, K2]
+    Risk: [R1, R2, R3]
+  likert_items: [A1, A2, A3, A4, K1, K2, R1, R2, R3]
+  controls: [Age, Gender]
+
+sem:
+  estimator: "MLW"
+  solver: "SLSQP"
+  expected_moments: 66
+  expected_free_params: 30
+  expected_df: 36
+  primary_spec: |
+    Awareness =~ A1 + A2 + A3 + A4
+    Knowledge =~ K1 + K2
+    Risk =~ R1 + R2 + R3
+    Knowledge ~ Awareness + Age + Gender
+    Risk ~ Knowledge + Awareness + Age + Gender
+    Awareness ~~ Age + Gender
+    Age ~~ Age + Gender
+    Gender ~~ Gender
+  # Pre-registered fallback specs (used ONLY if primary_spec df != 36, or for documented comparison)
+  alternative_specs:
+    alt1_semopy_default_no_exocov: |
+      Awareness =~ A1 + A2 + A3 + A4
+      Knowledge =~ K1 + K2
+      Risk =~ R1 + R2 + R3
+      Knowledge ~ Awareness + Age + Gender
+      Risk ~ Knowledge + Awareness + Age + Gender
+    alt2_semopy_fixedx_with_aw_cov: |
+      Awareness =~ A1 + A2 + A3 + A4
+      Knowledge =~ K1 + K2
+      Risk =~ R1 + R2 + R3
+      Knowledge ~ Awareness + Age + Gender
+      Risk ~ Knowledge + Awareness + Age + Gender
+      Awareness ~~ Age + Gender
+
+monte_carlo:
+  n_obs: 263
+  alpha_level: 0.05
+  likert_min: 1
+  likert_max: 5
+  seeds:
+    - 202501
+    - 202502
+    - 202503
+    - 202504
+    - 202505
+    - 202506
+    - 202507
+    - 202508
+    - 202509
+    - 202510
+    - 202511
+    - 202512
+    - 202513
+    - 202514
+    - 202515
+    - 202516
+    - 202517
+    - 202518
+    - 202519
+    - 202520
+    - 202521
+    - 202522
+    - 202523
+    - 202524
+    - 202525
+    - 202526
+    - 202527
+    - 202528
+    - 202529
+    - 202530
+
+paper_targets:
+  table5_fit:
+    chi2: 42.910
+    df: 36
+    p_chi2: 0.199
+    rmsea: 0.027
+    pclose: 0.912
+    cfi: 0.989
+    tli_table: 0.983
+    tli_text: 0.989
+  table6_paths:
+    H1_Awareness_to_Risk: {beta: -0.085, p: 0.284, decision: "Rejected"}
+    H2_Awareness_to_Knowledge: {beta: 0.181, p: 0.016, decision: "Accepted"}
+    H3_Knowledge_to_Risk: {beta: 0.336, p: 0.000, decision: "Accepted"}
+    H4_Indirect_Awareness_Knowledge_Risk: {beta: 0.067, p: 0.048, decision: "Accepted"}
+    Age_to_Risk: {beta: 0.178, p: 0.016}
+    Gender_to_Risk: {beta: 0.034, p: 0.627}
+    Age_to_Knowledge: {beta: 0.283, p: 0.000}
+    Gender_to_Knowledge: {beta: -0.139, p: 0.042}
+  cronbach_alpha:
+    reported_values: [0.78, 0.74, 0.69]
+    suspected_mapping:
+      Awareness: 0.78
+      Risk: 0.74
+      Knowledge: 0.69
+  table7_robustness:
+    model1: {n: 185, chi2: 47.91, p_chi2: 0.088, rmsea: 0.042, pclose: 0.631, cfi: 0.973, tli: 0.959}
+    model2: {n: 130, chi2: 43.11, p_chi2: 0.1932, rmsea: 0.039, pclose: 0.638, cfi: 0.974, tli: 0.961}
+
+hihc:
+  dataset_name: "HIHC Survey Dataset (paper 3 data HIHC.sav)"
+  sha256: "4A149426F8B2F8992F4403566C7C8C4A140166A30512B60AEE4A8B67DEEBB3A9"
+  n_raw: 180
+  n_dedup: 178
+  controls: [Age, Gender, Education, Employment_type]
+  constructs:
+    ECA: [ECA1, ECA2, ECA3, ECA4, ECA5]
+    PCS: [PCS1, PCS2, PCS3, PCS4, PCS5]
+    PVI: [PVI1, PVI2, PVI3, PVI4, PVI5]
+    PCR: [PCR1, PCR2, PCR3, PCR4, PCR5]
+    MBE: [MBE1, MBE2, MBE3, MBE4, MBE5]
+  sem:
+    estimator: "MLW"
+    solver: "SLSQP"
+    spec: |
+      ECA =~ ECA1 + ECA2 + ECA3 + ECA4 + ECA5
+      PCS =~ PCS1 + PCS2 + PCS3 + PCS4 + PCS5
+      PVI =~ PVI1 + PVI2 + PVI3 + PVI4 + PVI5
+      PCR =~ PCR1 + PCR2 + PCR3 + PCR4 + PCR5
+      MBE =~ MBE1 + MBE2 + MBE3 + MBE4 + MBE5
+      PCR ~ ECA + PCS + PVI + Age + Gender + Education + Employment_type
+      MBE ~ PCR + ECA + PCS + PVI + Age + Gender + Education + Employment_type
+  ml:
+    cv_folds: 5
+    seeds: [42, 43, 44]
+    n_bootstrap: 1000
+    targets: [PCR, MBE]
+    predictor_constructs:
+      PCR: [ECA, PCS, PVI]
+      MBE: [ECA, PCS, PVI, PCR]
+    models:
+      ridge_alpha: 10.0
+      rf_n_estimators: 200
+      rf_max_depth: 5
+      gbr_n_estimators: 100
+      gbr_max_depth: 3
+      gbr_learning_rate: 0.05
+      et_n_estimators: 200
+      et_max_depth: 6
+      pls_n_components: 3
+

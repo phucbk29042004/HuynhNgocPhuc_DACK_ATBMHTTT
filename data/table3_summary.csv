@@ -1,0 +1,13 @@
+variable,paper_table3_label,construct,item_description,mean,se,sd_implied
+A1,A1: Wireless home solutions,Awareness,Your wireless home security and fire detection system,4.030,0.068,1.1027746823354263
+A2,A1: Internet-connected car,Awareness,Your internet-connected car,4.034,0.061,0.9892537591538383
+A3,A1: Dark web,Awareness,The dark web (areas of the internet to which you don't have access),4.340,0.067,1.0865574075952
+A4,A1: IoT devices,Awareness,Any devices you own that are in the Internet of Things (IoT),4.051,0.067,1.0865574075952
+K1,K1: Technology/data integration,Knowledge,The rapid integration of technology and data has increased my personal cyber risk profile,3.511,0.066,1.0703401328549724
+K2,K2: Third party holding personal information,Knowledge,My personal cyber risk is significantly higher due to third party organisations holding my personal information,3.672,0.073,1.1838610560365604
+R1,R1: Cyberspace is dynamic,Risk,The fact that cyberspace changes all the time. It's never static,4.528,0.044,0.7135600885699817
+R2,R2: Data grows continuously,Risk,The fact that the amount of data just keeps growing. More data equals more risk,4.434,0.048,0.7784291875308891
+R3,R3: Interconnectivity,Risk,The fact that our technology is becoming more and more inter-connected,4.468,0.048,0.7784291875308891
+Age,Age,Control,Participant age (years),36.46,0.719,11.66022053822311
+Gender,Gender,Control,Participant gender (numeric code in survey),1.332,0.031,0.5027355169470325
+

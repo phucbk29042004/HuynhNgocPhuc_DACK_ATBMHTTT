@@ -1,0 +1,18 @@
+{
+  "timestamp_utc": "2026-11-12T01:45:24.874588+00:00",
+  "python_version": "3.14.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "timings_sec": {
+    "build_cov_sec": 0.0097,
+    "fit_sem_sec": 1.0202,
+    "alpha_check_sec": 0.015,
+    "consistency_checks_sec": 0.0151,
+    "simulate_mc_30seeds_sec": 13.0133,
+    "build_replication_map_sec": 1.2541,
+    "total_sec": 15.3366
+  },
+  "cov_is_pd": true,
+  "sem_df": 36,
+  "sem_converged": true,
+  "mc_converged": "30/30"
+}

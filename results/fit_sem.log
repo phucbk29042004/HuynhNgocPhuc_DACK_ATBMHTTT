@@ -1,0 +1,11 @@
+2026-11-12 08:45:10,567 [INFO] fit_sem: Primary SEM converged=True (Optimization terminated successfully) | f_ML=0.17853356 | |f_SLSQP - f_LBFGSB|=6.321e-07
+2026-11-12 08:45:10,567 [INFO] fit_sem: Moments=66, ActiveParams=30 (expected=30), DoF=36 (expected=36) | Breakdown={'free_loadings_Lambda': 6, 'fixed_loadings_Lambda': 3, 'error_variances_Theta': 9, 'disturbance_variances_Psi_endo': 2, 'exogenous_variances_Psi_exo': 3, 'exogenous_covariances_Psi_exo': 3, 'structural_paths_Beta': 7, 'other_active': 0}
+2026-11-12 08:45:10,568 [INFO] fit_sem: Fit indices: chi2=46.9543 (df=36, p=0.1045), RMSEA=0.0341, PCLOSE=0.8370, CFI=0.9829, TLI=0.9739
+2026-11-12 08:45:10,575 [INFO] fit_sem: Path H1_Awareness_to_Risk                 | std=0.1147 (Delta SE=0.0751, p=0.1265) | unstd=0.0657 (SE=0.0436, p=0.1316)
+2026-11-12 08:45:10,575 [INFO] fit_sem: Path H2_Awareness_to_Knowledge            | std=0.1188 (Delta SE=0.0787, p=0.1311) | unstd=0.0943 (SE=0.0646, p=0.1446)
+2026-11-12 08:45:10,575 [INFO] fit_sem: Path H3_Knowledge_to_Risk                 | std=0.2971 (Delta SE=0.0832, p=0.0004) | unstd=0.2144 (SE=0.0664, p=0.0012)
+2026-11-12 08:45:10,575 [INFO] fit_sem: Path Age_to_Risk                          | std=0.2101 (Delta SE=0.0700, p=0.0027) | unstd=0.0091 (SE=0.0031, p=0.0038)
+2026-11-12 08:45:10,576 [INFO] fit_sem: Path Gender_to_Risk                       | std=-0.1265 (Delta SE=0.0678, p=0.0619) | unstd=-0.1272 (SE=0.0691, p=0.0656)
+2026-11-12 08:45:10,576 [INFO] fit_sem: Path Age_to_Knowledge                     | std=0.2491 (Delta SE=0.0705, p=0.0004) | unstd=0.0150 (SE=0.0049, p=0.0023)
+2026-11-12 08:45:10,576 [INFO] fit_sem: Path Gender_to_Knowledge                  | std=-0.0032 (Delta SE=0.0722, p=0.9643) | unstd=-0.0045 (SE=0.1006, p=0.9643)
+2026-11-12 08:45:10,576 [INFO] fit_sem: Path H4_Indirect_Awareness_Knowledge_Risk | std=0.0353 (Delta SE=0.0255, p=0.1657) | unstd=0.0202 (SE=0.0148, p=0.1713)

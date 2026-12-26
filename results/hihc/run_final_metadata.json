@@ -1,0 +1,23 @@
+{
+  "timestamp_utc": "2026-12-08T04:22:55.666556+00:00",
+  "python_version": "3.14.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "timings_sec": {
+    "hihc_prepare_sec": 0.0896,
+    "hihc_sem_sec": 0.4076,
+    "hihc_ml_sec": 127.6953,
+    "hihc_report_sec": 1.611,
+    "total_sec": 129.8175
+  },
+  "sha256_verified": true,
+  "n_raw": 180,
+  "n_dedup": 178,
+  "sem_dedup_cfi": 0.857,
+  "sem_dedup_rmsea": 0.0644,
+  "figures": {
+    "corr_heatmap": "D:\\dt009\\results\\figures\\hihc_corr_heatmap.png",
+    "model_comparison": "D:\\dt009\\results\\figures\\hihc_model_comparison.png",
+    "feature_importance": "D:\\dt009\\results\\figures\\hihc_feature_importance.png",
+    "pred_vs_actual": "D:\\dt009\\results\\figures\\hihc_pred_vs_actual.png"
+  }
+}

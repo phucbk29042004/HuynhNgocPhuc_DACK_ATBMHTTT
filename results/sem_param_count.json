@@ -1,0 +1,23 @@
+{
+  "n_observed_vars": 11,
+  "observed_moments": 66,
+  "n_active_params": 30,
+  "n_fixed_params": 3,
+  "fixed_param_names": [
+    "_b1",
+    "_b5",
+    "_b7"
+  ],
+  "df": 36,
+  "breakdown": {
+    "free_loadings_Lambda": 6,
+    "fixed_loadings_Lambda": 3,
+    "error_variances_Theta": 9,
+    "disturbance_variances_Psi_endo": 2,
+    "exogenous_variances_Psi_exo": 3,
+    "exogenous_covariances_Psi_exo": 3,
+    "structural_paths_Beta": 7,
+    "other_active": 0
+  },
+  "breakdown_sum": 30
+}

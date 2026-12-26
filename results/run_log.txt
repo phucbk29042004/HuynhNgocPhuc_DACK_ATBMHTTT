@@ -1,0 +1,2 @@
+2026-11-12 08:45:09,546 [INFO] run_all: Starting approximate replication pipeline | n=263 | config=D:\dt009\config\config.yaml
+2026-11-12 08:45:24,904 [INFO] run_all: Pipeline completed in 15.34s | metadata saved to results/run_metadata.json

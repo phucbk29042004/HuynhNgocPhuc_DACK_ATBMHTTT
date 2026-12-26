@@ -1,0 +1,3 @@
+2026-11-12 08:45:10,586 [INFO] alpha_check: Awareness (k=4): alpha_std=0.7926, alpha_raw=0.7907, mean_r=0.4886 | paper_suspected=0.78 (|diff_std|=0.0126)
+2026-11-12 08:45:10,587 [INFO] alpha_check: Knowledge (k=2): alpha_std=0.6809, alpha_raw=0.6786, mean_r=0.5162 | paper_suspected=0.69 (|diff_std|=0.0091)
+2026-11-12 08:45:10,589 [INFO] alpha_check: Risk (k=3): alpha_std=0.7404, alpha_raw=0.7395, mean_r=0.4874 | paper_suspected=0.74 (|diff_std|=0.0004)

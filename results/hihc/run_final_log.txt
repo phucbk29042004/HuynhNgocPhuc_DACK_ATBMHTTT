@@ -1,0 +1,2 @@
+2026-12-08 11:20:45,862 [INFO] run_final: Starting Final-Term HIHC pipeline | config=D:\dt009\config\config.yaml
+2026-12-08 11:22:55,711 [INFO] run_final: Final-Term HIHC pipeline completed in 129.82s
